@@ -98,11 +98,11 @@ public:
     } rate_t;
 
     typedef enum clock_out {
-        CO_OFF = 0b000000, CO_1 = 0b010000, CO_2 = 0b100000, CO_4 = 0b110000
+        CO_OFF = 0b0000000, CO_1 = 0b0100000, CO_2 = 0b1000000, CO_4 = 0b1100000  // ADCON bits 6-5
     } clock_out_t;
 
     typedef enum detect_current {
-        DC_OFF = 0b0000, DC_0_5 = 0b0100, DC_2 = 0b1000, DC_10 = 0b1100
+        DC_OFF = 0b00000, DC_0_5 = 0b01000, DC_2 = 0b10000, DC_10 = 0b11000  // ADCON bits 4-3
     } detect_current_t;
 
     typedef enum pin {
